@@ -1,0 +1,42 @@
+{
+  "source": "EPA AirData daily PM2.5 parameter 88101",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "raw_rows": 3242020,
+  "invalid_or_missing_date_or_value_removed": 10768,
+  "duplicate_station_date_rows_removed": 2014813,
+  "clean_rows": 1216439,
+  "stations": 1115,
+  "date_min": "2021-01-01",
+  "date_max": "2024-12-31",
+  "nonblank_event_rows": 323538,
+  "data_note": "Daily pre-generated file has no row-level validity flag; nonnegative numeric means retained, event observations retained, duplicate station-days resolved by observation percent then count then lowest POC.",
+  "forecast_rows": 1129490,
+  "train_rows": 811938,
+  "validation_rows": 156137,
+  "test_rows": 161415,
+  "fitted_rows": 100000,
+  "scored_rows_per_split": 100000,
+  "split": "train target dates <2024-01-01; validation 2024-01-01..2024-06-30; test 2024-07-01..2024-12-31",
+  "horizon": "next calendar day at same site; rows without consecutive-day observations omitted",
+  "models": [
+    "station-season historical mean",
+    "Ridge regression",
+    "Random Forest"
+  ],
+  "feature_columns": [
+    "latitude",
+    "longitude",
+    "lag1",
+    "roll3",
+    "roll7",
+    "month",
+    "dow",
+    "doy_sin",
+    "doy_cos"
+  ]
+}

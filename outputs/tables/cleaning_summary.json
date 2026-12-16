@@ -1,0 +1,18 @@
+{
+  "source": "EPA AirData daily PM2.5 parameter 88101",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "raw_rows": 3242020,
+  "invalid_or_missing_date_or_value_removed": 10768,
+  "duplicate_station_date_rows_removed": 2014813,
+  "clean_rows": 1216439,
+  "stations": 1115,
+  "date_min": "2021-01-01",
+  "date_max": "2024-12-31",
+  "nonblank_event_rows": 323538,
+  "data_note": "Daily pre-generated file has no row-level validity flag; nonnegative numeric means retained, event observations retained, duplicate station-days resolved by observation percent then count then lowest POC."
+}
