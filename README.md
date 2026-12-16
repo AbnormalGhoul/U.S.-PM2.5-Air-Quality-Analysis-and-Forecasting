@@ -8,15 +8,15 @@ The source is EPA AirData / Air Quality System (AQS), using daily PM2.5 observat
 
 Download source: [EPA AirData files](https://aqs.epa.gov/aqsweb/airdata/download_files.html).
 
-## Current analysis scope
+## Pipeline
 
 The current pipeline uses daily PM2.5 observations, calendar and location features, and recent site-level readings to compare a station/season baseline, Ridge regression, and Random Forest.
 
-## Working in this folder
+## Environment
 
 The intended environment is Python 3.x with Jupyter notebooks or Google Colab. We also used pandas, NumPy, Matplotlib, Seaborn, Plotly, GeoPandas, scikit-learn, XGBoost, and statsmodels.
 
-## Run the current pipeline
+## Compiling
 
 On Windows PowerShell:
 
